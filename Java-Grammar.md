@@ -11,3 +11,7 @@
 
 ` i.e. String inputValue = sc.nextLine();
       String[] splictedValue = inputValue.split(","); ` 
+
+* 형변환 (Wrapper Class)
+` Integer.parseInt() : String을 Integer로 변환 `
+` int inputDan = Integer.parseInt(splictedValue[0]); `
