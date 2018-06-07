@@ -18,3 +18,6 @@
 ` Integer.parseInt() : String을 Integer로 변환 `
 
 ` int inputDan = Integer.parseInt(splictedValue[0]); `
+
+* system.out.printf : 문자열 포맷
+
