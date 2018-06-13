@@ -7,3 +7,5 @@
 
 * crtl + shft + m : 자동 imoprt
 * ctrl + shft + f : 자동 들여쓰기 정렬
+
+* ctrl + shft + / : 한줄 주석달기
